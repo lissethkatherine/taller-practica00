@@ -7,3 +7,6 @@
 
 ## Sinopsis
 Link viaja a través del tiempo para detener a Ganondorf y salvar el reino de Hyrule
+
+## Imagen
+![Zelda Art](https://url-de-ejemplo.com/zelda.jpg)
