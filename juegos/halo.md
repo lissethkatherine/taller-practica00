@@ -7,3 +7,6 @@
 
 ## Sinopsis
 Master Chief lucha contra el Covenant en un anillo artificial llamado Halo.
+
+## Sinopsis
+Master Chief lucha contra el Covenant en un anillo artificial llamado Halo.
