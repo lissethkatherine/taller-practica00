@@ -4,3 +4,6 @@
 - **Desarrollador:** Bungie
 - **Año:** 2001
 - **Plataforma:** Xbox
+
+## Sinopsis
+Master Chief lucha contra el Covenant en un anillo artificial llamado Halo.
